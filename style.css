@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+nav {
+    background-color: black;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+h1 {
+    margin-top: 40px;
+}
+
+p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+/* Background colors */
+
+body.home {
+    background: white;
+}
+
+body.red {
+    background-color: red;
+    color: white;
+}
+
+body.orange {
+    background-color: orange;
+}
+
+body.yellow {
+    background-color: yellow;
+}
+
+body.green {
+    background-color: green;
+    color: white;
+}
+
+body.blue {
+    background-color: blue;
+    color: white;
+}
+
+body.purple {
+    background-color: purple;
+    color: white;
+}
